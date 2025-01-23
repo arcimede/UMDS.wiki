@@ -7,9 +7,11 @@ you need:
 - Power PCB with a switching PS for +5V (SPEISUNG1 with only the components for +5V)
 - LCD and serial PCB (LCD-SM-SER)
 - Stepper interface PCB for 4 motors (SM-INT)
-- Sensor and hearter interface PCB (SINT)
+- Sensor and heater interface PCB (SINT)
 
 
 ![20250123_164047 (Groß)](https://github.com/user-attachments/assets/84a2fc01-4d4e-41c6-a1f7-9ac7e87de668)
 
 The documentation can be found on my homepage -> UMDS (sorry mostly in German)
+
+If you would like to run a small machine, you can realize with two stepper drivers PCBs placed on the Bus (TB6600 or TMC22xy) and a SM-HOME-INT PCB for the reference switches.
