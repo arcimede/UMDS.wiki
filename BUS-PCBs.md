@@ -16,5 +16,6 @@ BUS4x4E
 ![BUS4Ex4E (Groß)](https://github.com/user-attachments/assets/6e9acc1e-0d37-4ca0-b593-8807a6d38942)
 BUS4Ex4E
 
-![RACK7-3 (Groß)](https://github.com/user-attachments/assets/09b40d65-27dd-4913-ae32-62a863fb0eba)
+![RACK7-DRUCK (Groß)](https://github.com/user-attachments/assets/157b93fc-b946-43e0-9ade-32aa62e7a257)
+
 
