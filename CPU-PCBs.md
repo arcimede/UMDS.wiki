@@ -1,8 +1,8 @@
 actual there are the following PCBs created:
 
 - ATMEGA 644
-- ATMEGA xxUy *
-- ATMEGA 328  *
+- ATMEGA xxUy (1)
+- ATMEGA 328  (1)
 
 - ESP32 NODECPU
 - ESP32 NODECPU30-38
@@ -13,4 +13,4 @@ actual there are the following PCBs created:
 
 
 Documentation on www.systech-gmbh.ch
-* DOC to be done 
+(1) DOC to be done 
