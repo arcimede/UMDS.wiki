@@ -11,9 +11,10 @@ you need:
 
 
 ![20250123_164047 (Groß)](https://github.com/user-attachments/assets/84a2fc01-4d4e-41c6-a1f7-9ac7e87de668)
+The PCBs
 
 ![ATMEGA644-LCD (Groß)](https://github.com/user-attachments/assets/44613730-d567-4709-92c3-62bdc2137338)
-
+ATMEGA644 CPU and LCD-SM-SER
 
 The documentation can be found on my homepage -> UMDS (sorry mostly in German)
 
