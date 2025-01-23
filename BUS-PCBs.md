@@ -15,3 +15,5 @@ BUS4x4E
 
 ![BUS4Ex4E (Groß)](https://github.com/user-attachments/assets/6e9acc1e-0d37-4ca0-b593-8807a6d38942)
 BUS4Ex4E
+
+![Rack3 (Groß)](https://github.com/user-attachments/assets/f9266e9a-fa85-4bb3-a865-0fe1cdf5a5c2)
