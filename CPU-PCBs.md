@@ -20,3 +20,5 @@ Pictures:
 ![ATMEGA-644 (Groß)](https://github.com/user-attachments/assets/f5d7233f-d6e4-42d3-9ded-a25d2ead314f)
 ![ESP32-WROOM (Groß)](https://github.com/user-attachments/assets/c839a96b-b9b6-4774-9fcc-69d949838059)
 ![PI-PICO (Groß)](https://github.com/user-attachments/assets/817c14ab-b8e2-43b4-aff9-0a9cd7958c6f)
+
+Some of the PCBs are the milled prototypes (on an LPKF101)
