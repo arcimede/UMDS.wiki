@@ -17,6 +17,6 @@ BUS4x4E
 BUS4Ex4E
 
 ![RACK7-DRUCK (Groß)](https://github.com/user-attachments/assets/157b93fc-b946-43e0-9ade-32aa62e7a257)
-the printed RACK (STL on www.Systech-gmbh.ch)
+the printed RACK (STL on [www.Systech-gmbh.ch](http://www.systech-gmbh.ch/Files/Other/STL/RACK7-5K.stl))
 
 
