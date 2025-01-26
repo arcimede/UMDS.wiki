@@ -1,6 +1,7 @@
 **UMDS** the Universal Microcontroller Develop System
 
-![](https://systech-gmbh.ch/Files/Image/PP-Bilder/UMDSRack1.jpg)
+![RACK7-4 (Groß)](https://github.com/user-attachments/assets/c8a689bd-faf8-419a-80c5-2eadc20ed27e)
+
 
 Two UMDS PCB on the 7 slot BUS in a printed RACK!
 
