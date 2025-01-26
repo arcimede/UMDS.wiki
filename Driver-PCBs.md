@@ -14,5 +14,7 @@ The TMC22xy stepper driver
 
 
 ![TMC22xx-EXT (Groß)](https://github.com/user-attachments/assets/bfbab236-fc09-4aae-874d-3d14cecd3536)
+![TMC22xy-EXT-Test](https://github.com/user-attachments/assets/61051558-1fb1-4ea1-9c31-fff44f221a2a)
+
 
 The replacement PCB for TB.... stepper driver with TMC22xy modules.
